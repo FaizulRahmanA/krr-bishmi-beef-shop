@@ -1,35 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ta">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bishmi Beef Shop - Fresh & Hygienic Halal Meat</title>
+  <title>Bishmi Beef Shop (பிஸ்மி பீஃப் ஷாப்) - Fresh Halal Meat &amp; Combos</title>
   <style>
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: 'Noto Sans Tamil', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
     body {
-      background-color: #f8f9fa;
+      background-color: #f6f7f9;
       color: #222;
-      line-height: 1.6;
+      line-height: 1.65;
     }
     header {
-      background: linear-gradient(135deg, #8b0000, #b22222);
+      background: linear-gradient(135deg, #7a0000, #b22222);
       color: #fff;
       text-align: center;
-      padding: 28px 16px;
+      padding: 26px 16px;
     }
     header h1 {
-      font-size: 28px;
+      font-size: 25px;
       margin-bottom: 6px;
-      letter-spacing: 0.5px;
     }
     header p {
-      font-size: 14px;
-      opacity: 0.95;
+      font-size: 13.5px;
+      opacity: 0.96;
+      max-width: 680px;
+      margin: 0 auto;
     }
     .badge {
       display: inline-block;
@@ -42,9 +43,9 @@
       margin-top: 10px;
     }
     .container {
-      max-width: 720px;
+      max-width: 820px;
       margin: 20px auto;
-      padding: 0 16px;
+      padding: 0 14px;
     }
     .info-bar {
       background: #fff;
@@ -52,24 +53,26 @@
       padding: 14px 16px;
       border-radius: 8px;
       box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-      margin-bottom: 20px;
-      font-size: 14px;
+      margin-bottom: 22px;
+      font-size: 13.5px;
     }
     .info-bar p {
-      margin-bottom: 4px;
+      margin-bottom: 5px;
     }
-    h2 {
-      font-size: 20px;
+    .info-bar p:last-child {
+      margin-bottom: 0;
+    }
+    .section-title {
+      font-size: 19px;
       color: #8b0000;
-      margin-bottom: 12px;
-      border-bottom: 2px solid #eee;
+      margin: 24px 0 12px;
+      border-bottom: 2px solid #e2e5e9;
       padding-bottom: 6px;
     }
     .menu-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
-      margin-bottom: 24px;
+      gap: 14px;
     }
     .card {
       background: #fff;
@@ -77,36 +80,50 @@
       border-radius: 10px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
       display: flex;
+      flex-direction: column;
       justify-content: space-between;
-      align-items: center;
+      gap: 12px;
     }
-    .card-info h3 {
-      font-size: 17px;
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .card h3 {
+      font-size: 16px;
       color: #111;
+      margin-bottom: 4px;
     }
-    .card-info p {
+    .card p {
       font-size: 13px;
-      color: #666;
-      margin-top: 2px;
+      color: #555;
     }
-    .price-box {
+    .price-wrap {
       text-align: right;
+      flex-shrink: 0;
     }
     .price {
       display: block;
       font-size: 18px;
       font-weight: bold;
       color: #8b0000;
-      margin-bottom: 6px;
+    }
+    .old-price {
+      display: block;
+      font-size: 12.5px;
+      color: #888;
+      text-decoration: line-through;
     }
     .order-btn {
-      display: inline-block;
+      display: block;
+      text-align: center;
       background-color: #25d366;
       color: #fff;
       text-decoration: none;
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: bold;
-      padding: 8px 14px;
+      padding: 9px 14px;
       border-radius: 6px;
       transition: background 0.2s;
     }
@@ -115,16 +132,20 @@
     }
     .footer {
       text-align: center;
-      padding: 20px 16px;
-      background: #222;
+      padding: 22px 16px;
+      background: #1f2328;
       color: #ccc;
       font-size: 13px;
-      margin-top: 30px;
+      margin-top: 32px;
     }
     .footer strong {
       color: #fff;
     }
-    @media (min-width: 600px) {
+    .footer a {
+      color: #6ee79c;
+      text-decoration: none;
+    }
+    @media (min-width: 640px) {
       .menu-grid {
         grid-template-columns: 1fr 1fr;
       }
@@ -134,74 +155,207 @@
 <body>
 
   <header>
-    <h1>Bishmi Beef Shop</h1>
-    <p>100% Fresh, Tender &amp; Hygienic Halal Meat</p>
-    <span class="badge">Fresh Morning Cut Daily</span>
+    <h1>பிஸ்மி பீஃப் ஷாப் (Bishmi Beef Shop)</h1>
+    <p>தரமான மற்றும் சுவையான மாட்டிறைச்சி வகைகள் அனைத்தும் கிடைக்கும். செஸ்ட், நெக், முன் தொடை மற்றும் பின் தொடை பகுதிகள், ஈரல், கிட்னி போன்ற அனைத்துப் பகுதிகளும் சுத்தமாகவும், புதியதாகவும் தரப்படும்.</p>
+    <span class="badge">Booking: 6:30 AM – 1:00 PM • Delivery After 11:30 AM</span>
   </header>
 
   <div class="container">
     <div class="info-bar">
-      <p><strong>Shop Timings:</strong> Daily 6:00 AM – 1:00 PM</p>
-      <p><strong>Location:</strong> Pallapatti, Aravakurichi Taluk, Karur District</p>
-      <p><strong>Bulk &amp; Function Orders:</strong> Marriage &amp; Biryani orders accepted</p>
+      <p><strong>நேரம்:</strong> ஞாயிறு: 6:00 AM – 1:30 PM | திங்கள்–வியாழன்: 6:30 AM – 1:00 PM | வெள்ளி: 6:00 AM – 12:30 PM | சனி: 6:00 AM – 1:00 PM</p>
+      <p><strong>இடம்:</strong> பள்ளபட்டி, அரவக்குறிச்சி வட்டம், கரூர் மாவட்டம்</p>
+      <p><strong>ஆர்டர் &amp; டெலிவரி:</strong> காலை 6:30 முதல் மதியம் 1:00 வரை புக்கிங்; மதியம் 11:30-க்கு மேல் டெலிவரி</p>
     </div>
 
-    <h2>Today's Fresh Cuts &amp; Prices</h2>
-
+    <!-- 1. Special Pack -->
+    <h2 class="section-title">ஸ்பெஷல் கட்ஸ் (Special Pack)</h2>
     <div class="menu-grid">
-      <!-- Item 1 -->
       <div class="card">
-        <div class="card-info">
-          <h3>Curry Cut (With Bone)</h3>
-          <p>Fresh medium pieces ideal for gravy &amp; kulambu</p>
+        <div class="card-top">
+          <div>
+            <h3>பிரியாணி &amp; கிரேவி கட் (Brisket / நெஞ்சுக்கறி)</h3>
+            <p>கொழுப்பும் சதையும் கலந்த மென்மையான கறி (Soft &amp; Juicy). பிரியாணி, குழம்புக்கு பெஸ்ட்.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹450.00</span>
+            <span class="old-price">₹500.00</span>
+          </div>
         </div>
-        <div class="price-box">
-          <span class="price">₹400 / kg</span>
-          <a class="order-btn" href="https://wa.me/919629300294?text=Assalamu%20Alaikum%20Bishmi%20Beef%20Shop,%20I%20want%20to%20order%20Curry%20Cut%20(With%20Bone)." target="_blank">Order</a>
-        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%A3%E0%AE%BF%20%26%20%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AF%87%E0%AE%B5%E0%AE%BF%20%E0%AE%95%E0%AE%9F%E0%AF%8D%20(Brisket)%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
       </div>
 
-      <!-- Item 2 -->
       <div class="card">
-        <div class="card-info">
-          <h3>Boneless Special</h3>
-          <p>Clean trimmed meat for fry, chukka &amp; biryani</p>
+        <div class="card-top">
+          <div>
+            <h3>Boneless ஃப்ரை &amp; சுக்கா கட்</h3>
+            <p>எலும்பில்லாத சுத்தமான சதைப்பகுதி. மிளகு வறுவல் (Pepper Fry), சுக்கா, சில்லி பீஃப் செய்ய ஏற்றது.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹450.00</span>
+            <span class="old-price">₹500.00</span>
+          </div>
         </div>
-        <div class="price-box">
-          <span class="price">₹450 / kg</span>
-          <a class="order-btn" href="https://wa.me/919629300294?text=Assalamu%20Alaikum%20Bishmi%20Beef%20Shop,%20I%20want%20to%20order%20Boneless%20Special." target="_blank">Order</a>
-        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20Boneless%20%E0%AE%AB%E0%AF%8D%E0%AE%B0%E0%AF%88%20%26%20%E0%AE%9A%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%20%E0%AE%95%E0%AE%9F%E0%AF%8D%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
       </div>
 
-      <!-- Item 3 -->
       <div class="card">
-        <div class="card-info">
-          <h3>Minced Meat (Keema)</h3>
-          <p>Finely minced fresh meat for samosa &amp; cutlet</p>
+        <div class="card-top">
+          <div>
+            <h3>சூப் &amp; பாயா கட் (Nalli &amp; Bones)</h3>
+            <p>சத்தான சூப் மற்றும் பாயா வைக்கத் தேவையான நல்லி எலும்பு மற்றும் கழுத்துப் பகுதி (Neck).</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹400.00</span>
+            <span class="old-price">₹450.00</span>
+          </div>
         </div>
-        <div class="price-box">
-          <span class="price">₹420 / kg</span>
-          <a class="order-btn" href="https://wa.me/919629300294?text=Assalamu%20Alaikum%20Bishmi%20Beef%20Shop,%20I%20want%20to%20order%20Minced%20Meat%20(Keema)." target="_blank">Order</a>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%9A%E0%AF%82%E0%AE%AA%E0%AF%8D%20%26%20%E0%AE%AA%E0%AE%BE%E0%AE%AF%E0%AE%BE%20%E0%AE%95%E0%AE%9F%E0%AF%8D%20(Nalli%20%26%20Bones)%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+    </div>
+
+    <!-- 2. Easy Combo Pack -->
+    <h2 class="section-title">ஈஸி காம்போ பேக் (Easy Combo Pack)</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>ஃபேமிலி சண்டே காம்போ (1.5 Kg)</h3>
+            <p>1 Kg பிரியாணி கட் (நெஞ்சுக்கறி) + 500g ஃப்ரை கட் (Boneless) கொண்ட குடும்ப விருந்து பேக்.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹400.00</span>
+            <span class="old-price">₹450.00</span>
+          </div>
         </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%AB%E0%AF%87%E0%AE%AE%E0%AE%BF%E0%AE%B2%E0%AE%BF%20%E0%AE%9A%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%87%20%E0%AE%95%E0%AE%BE%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%8B%20(1.5%20Kg)%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
       </div>
 
-      <!-- Item 4 -->
       <div class="card">
-        <div class="card-info">
-          <h3>Fresh Liver &amp; Brain</h3>
-          <p>Limited morning stock available</p>
+        <div class="card-top">
+          <div>
+            <h3>ஸ்மால் ஃபேமிலி பேக் (500g Combo)</h3>
+            <p>350g குழம்பு கறி + 150g ஈரல் (Liver) அல்லது சுக்கா கட். பேச்சிலர் மற்றும் சிறிய குடும்பங்களுக்கு ஏற்றது.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹400.00</span>
+            <span class="old-price">₹450.00</span>
+          </div>
         </div>
-        <div class="price-box">
-          <span class="price">₹400 / kg</span>
-          <a class="order-btn" href="https://wa.me/919629300294?text=Assalamu%20Alaikum%20Bishmi%20Beef%20Shop,%20I%20want%20to%20order%20Fresh%20Liver." target="_blank">Order</a>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BE%E0%AE%B2%E0%AF%8D%20%E0%AE%AB%E0%AF%87%E0%AE%AE%E0%AE%BF%E0%AE%B2%E0%AE%BF%20%E0%AE%AA%E0%AF%87%E0%AE%95%E0%AF%8D%20(500g%20Combo)%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>ஹெல்த் &amp; சூப் பேக் (Health &amp; Soup Pack)</h3>
+            <p>500g நல்லி எலும்பு + 250g கழுத்துக்கறி (Neck) கொண்ட சத்தான காம்போ பேக்.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹400.00</span>
+            <span class="old-price">₹450.00</span>
+          </div>
         </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%B9%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%A4%E0%AF%8D%20%26%20%E0%AE%9A%E0%AF%82%E0%AE%AA%E0%AF%8D%20%E0%AE%AA%E0%AF%87%E0%AE%95%E0%AF%8D%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+    </div>
+
+    <!-- 3. Organ Meats -->
+    <h2 class="section-title">ஆர்கன் மீட்ஸ் (Organ Meats)</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>சுவரொட்டி</h3>
+            <p>இரும்புச்சத்து மற்றும் வைட்டமின் B12 நிறைந்தது. மிளகுப் பொரியல் மற்றும் வறுவலுக்கு மிகச் சுவையாக இருக்கும்.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹450.00</span>
+            <span class="old-price">₹500.00</span>
+          </div>
+        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>ஈரல் (Liver)</h3>
+            <p>குறைந்த கொழுப்பு, அதிக புரதம் மற்றும் இரும்புச்சத்து கொண்டது. கிரேவி மற்றும் தொக்கிற்கு அருமையாக இருக்கும்.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹450.00</span>
+            <span class="old-price">₹500.00</span>
+          </div>
+        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%88%E0%AE%B0%E0%AE%B2%E0%AF%8D%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>கிட்னி (Kidney)</h3>
+            <p>வைட்டமின் B12, இரும்புச்சத்து மற்றும் செலினியம் நிறைந்தது. மிளகு வறுவல் மற்றும் தவா ஃப்ரைக்கு ஏற்றது.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹450.00</span>
+            <span class="old-price">₹500.00</span>
+          </div>
+        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%95%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%A9%E0%AE%BF%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>நுரையீரல் (Lungs)</h3>
+            <p>குறைந்த கொழுப்புச் சத்து கொண்டது. வறுவல் (Pepper Fry / Chukka), பிரட்டல் மற்றும் தொக்கிற்கு ஏற்றது.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹100.00</span>
+            <span class="old-price">₹120.00</span>
+          </div>
+        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%A8%E0%AF%81%E0%AE%B0%E0%AF%88%E0%AE%AF%E0%AF%80%E0%AE%B0%E0%AE%B2%E0%AF%8D%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>மூளை (Brain)</h3>
+            <p>பிரெய்ன் ஃப்ரை / மசாலா மற்றும் முட்டை சேர்த்த வறுவலுக்கு ஏற்றது (அளவாக எடுத்துக்கொள்ள பரிந்துரைக்கப்படுகிறது).</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹60.00</span>
+            <span class="old-price">₹70.00</span>
+          </div>
+        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20%E0%AE%AE%E0%AF%82%E0%AE%B3%E0%AF%88%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
+      </div>
+    </div>
+
+    <!-- 4. Pre-Booking Items -->
+    <h2 class="section-title">முன்பதிவு ஆர்டர்கள் (Friday &amp; Sunday Pre-Booking Items)</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <div class="card-top">
+          <div>
+            <h3>விசேஷ &amp; மொத்த ஆர்டர் (Marriage &amp; Function Bulk)</h3>
+            <p>கல்யாணம், விருந்து மற்றும் வீட்டு விசேஷங்களுக்கு வெள்ளி மற்றும் ஞாயிறு முன்பதிவு சிறப்பு விலையில் வழங்கப்படும்.</p>
+          </div>
+          <div class="price-wrap">
+            <span class="price">₹450.00</span>
+            <span class="old-price">₹500.00</span>
+          </div>
+        </div>
+        <a class="order-btn" href="https://wa.me/919629300294?text=%E0%AE%85%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%81%20%E0%AE%85%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%AE%E0%AE%BF%20%E0%AE%AA%E0%AF%80%E0%AE%85%E0%AF%8D%E0%AE%AB%E0%AF%8D%20%E0%AE%B7%E0%AE%BE%E0%AE%AA%E0%AF%8D%2C%20Pre-Booking%20%E0%AE%B5%E0%AE%BF%E0%AE%9A%E0%AF%87%E0%AE%B7%20%E0%AE%86%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%20%E0%AE%AA%E0%AF%87%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%AE%E0%AF%8D." target="_blank">WhatsApp ஆர்டர்</a>
       </div>
     </div>
   </div>
 
   <div class="footer">
-    <p><strong>Bishmi Beef Shop</strong> • Pallapatti</p>
-    <p>Call / WhatsApp: +91 9629300294</p>
+    <p><strong>பிஸ்மி பீஃப் ஷாப் (Bishmi Beef Shop)</strong> • பள்ளபட்டி, கரூர் மாவட்டம்</p>
+    <p>Call / WhatsApp: +91 96293 00294 • Email: faizulumar94@gmail.com</p>
+    <p>Website: <a href="https://faizulrahmana.github.io/My-Website/" target="_blank">faizulrahmana.github.io/My-Website</a></p>
   </div>
 
 </body>
